@@ -12,6 +12,17 @@ Translate files using [Argos Translate](https://github.com/argosopentech/argos-t
 pip install argos-translate-files
 ```
 
+## Command line
+
+With a German-to-English Argos translation model installed,
+run either command to translate `src.pdf` to `dst.pdf`.
+
+```sh
+argos-translate-files -f de -t en -o dst.pdf src.pdf
+argos-translate-files --from=de --to=en --output=dst.pdf src.pdf
+```
+
+You can also run the CLI with `python -m argostranslatefiles` using the same arguments.
 
 ## Example
 

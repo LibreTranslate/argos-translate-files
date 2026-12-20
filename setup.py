@@ -16,5 +16,8 @@ setup(
     author_email="contact@sebastien-thuret.fr",
     url="https://github.com/LibreTranslate/argos-translate-files",
     packages=find_packages(),
+    entry_points={
+        "console_scripts": ["argos-translate-files=argostranslatefiles.__main__:main"],
+    },
     install_requires=required_packages,
 )
